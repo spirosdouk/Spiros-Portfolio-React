@@ -1,11 +1,8 @@
 import React from "react";
 import Image from "next/image";
-import PreviewModal from "./PreviewModals";
 import ProfileImage from "./Profileimage";
 
 export default function HeroSection() {
-  const documentUrl = "/assets/Resume-SpyrosDoukeris.pdf";
-
   return (
     <section id="about">
       <div className="mx-auto max-w-7xl text-primary flex flex-col lg:flex-row items-center justify-between px-4 lg:px-48 py-24 space-y-8 lg:space-y-0">
@@ -62,22 +59,6 @@ export default function HeroSection() {
             at ICS-FORTH, pursuing an M.Sc. in Computer Science at the
             University of Crete.
           </p>
-          <div className="flex items-center space-x-4 mt-12">
-            <button
-              type="button"
-              className="bg-white text-gray-900 rounded-full px-3 py-1.5 text-sm lg:px-6 lg:py-2 lg:text-base font-semibold hover:bg-gray-200 transition duration-300"
-            >
-              <a
-                href="/assets/Resume-SpyrosDoukeris.pdf"
-                download="Resume-SpyrosDoukeris.pdf"
-              >
-                Download CV
-              </a>
-            </button>
-            <div className="hidden lg:block">
-              <PreviewModal document={documentUrl} />
-            </div>
-          </div>
         </div>
 
         <div className="hidden lg:flex flex-col items-center">

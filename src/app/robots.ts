@@ -5,7 +5,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: "/private/",
+      disallow: ["/private/", "/blog", "/blog/"],
     },
     sitemap: "https://spiros-portfolio.vercel.app/sitemap.xml",
   };

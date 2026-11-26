@@ -38,12 +38,6 @@ export default function Navbar() {
                     : link.charAt(0).toUpperCase() + link.slice(1)}
                 </a>
               ))}
-              <a
-                href="/blog"
-                className="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:text-white transition-colors"
-              >
-                Blog
-              </a>
             </div>
           </div>
 

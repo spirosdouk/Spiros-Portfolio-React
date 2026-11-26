@@ -15,7 +15,6 @@ export default function MobileNavbar() {
     { href: "/#experience", label: "Experience" },
     { href: "/#projects", label: "Projects" },
     { href: "/#courses", label: "Publications & Professional Service" },
-    { href: "/blog", label: "Blog" },
     { href: "/#contact", label: "Contact Me" },
   ];
 
