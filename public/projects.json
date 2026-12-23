@@ -27,7 +27,7 @@
     "imageAlt": "RecipeSharing App Screenshot",
     "techStack": ["angular", "typescript", "bootstrap"],
     "liveDemoUrl": null,
-    "githubUrl": "https://github.com/spirosdouk/RecipeSharing-App"
+    "githubUrl": null
   },
   {
     "id": "unityrunner",
