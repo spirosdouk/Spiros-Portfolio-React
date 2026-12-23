@@ -20,16 +20,6 @@
     "githubUrl": null
   },
   {
-    "id": "recipes",
-    "title": "RecipeSharing Platform",
-    "description": "A web app for sharing and discovering recipes based on dietary preferences, cuisine, and available ingredients.",
-    "imageUrl": "/images/recipesapp.png",
-    "imageAlt": "RecipeSharing App Screenshot",
-    "techStack": ["angular", "typescript", "bootstrap"],
-    "liveDemoUrl": null,
-    "githubUrl": null
-  },
-  {
     "id": "unityrunner",
     "title": "Unity Runner Game",
     "description": "A fast-paced runner game developed using Unity and deployed as a WebGL application. Navigate through obstacles, collect power-ups, and achieve high scores!",
