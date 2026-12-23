@@ -44,5 +44,5 @@ export interface Project {
   imageAlt: string;
   techStack: TechKey[];
   liveDemoUrl: string | null;
-  githubUrl: string;
+  githubUrl: string | null;
 }

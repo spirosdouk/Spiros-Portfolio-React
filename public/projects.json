@@ -2,7 +2,7 @@
   {
     "id": "uoc-assistant",
     "title": "UoC-Assistant",
-    "description": "A full-stack student planner built with React, TypeScript, CSS, HTML, FastAPI, and Python that generates custom semester plans based on work hours and goals, using Python checks to enforce prerequisites and prevent exam overlaps. Includes a Gemini API RAG chatbot over academic PDFs with exact source citations.",
+    "description": "A full-stack study planner built with React, TypeScript, FastAPI and Python. Gemini proposes a semester plan, and Python code rejects courses that break prerequisite, exam-period or completed-course rules. Includes a RAG chat over official department PDFs that links answers to their source documents.",
     "imageUrl": "/images/uoc_logo.png",
     "imageAlt": "UoC-Assistant Student Academic Platform",
     "techStack": ["react", "typescript"],
@@ -17,7 +17,7 @@
     "imageAlt": "GameHub Screenshot",
     "techStack": ["react", "typescript", "chakraui", "vercel"],
     "liveDemoUrl": "https://game-hub-pi-blue-85.vercel.app",
-    "githubUrl": "https://github.com/spirosdouk/GameLib-hub"
+    "githubUrl": null
   },
   {
     "id": "recipes",
